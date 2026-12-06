@@ -159,7 +159,7 @@ The application package can be distributed through the repository's **Releases**
 
 Replace the link below after setting up the repository:
 
-**[Download Velora — GitHub Releases](https://github.com/USERNAME/REPOSITORY/releases/latest)**
+**[Download Velora — GitHub Releases](https://github.com/akimmstar/velora-coffee-house/releases/latest)**
 
 ---
 
