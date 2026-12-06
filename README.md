@@ -46,13 +46,13 @@ Urutan berikut disusun berdasarkan fungsi dan status yang terlihat pada antarmuk
 
 Jalankan aplikasi desktop Velora. Masuk menggunakan akun yang telah disiapkan. Jika koneksi database belum tersedia, gunakan menu **Pengaturan koneksi database** sebelum melanjutkan.
 
-![Halaman login desktop Velora](screenshots/01-login-desktop.png)
+![Halaman login desktop Velora](screenshots/Screenshots(152).png)
 
 ### 2. Menyiapkan menu dan stok awal
 
 Pada halaman **Menu & stok**, pengguna yang memiliki akses dapat mengelola katalog menu. Form yang tersedia memuat kode, nama menu, kategori, harga, dan stok porsi. Daftar menu dapat dicari dan dipilih untuk diedit.
 
-![Halaman menu dan stok](screenshots/02-menu-dan-stok.png)
+![Halaman menu dan stok](screenshots/Screenshots(156).png)
 
 Untuk penambahan persediaan, gunakan halaman **Stok owner**. Masukkan jumlah tambahan dan alasan penambahan. Sistem menampilkan jumlah stok setiap menu serta riwayat penambahan stok. Pada tampilan aplikasi, stok sebanyak **5 porsi atau kurang** diberi penanda khusus.
 
