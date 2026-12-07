@@ -19,9 +19,12 @@ This repository serves as a **project showcase and application documentation**. 
 
 Velora has three main areas of use shown in this documentation:
 
-1. **Desktop Application** — for menu and inventory management, cashier transactions, payment history, order queues, and owner reports.
-2. **Owner Command Center (Web)** — for monitoring business summaries, sales charts, staff activity, and table QR settings.
-3. **Staff Workspace (Web)** — for receiving customer orders and updating their preparation status.
+1. **Desktop Application**
+   for menu and inventory management, cashier transactions, payment history, order queues, and owner reports.
+3. **Owner Command Center (Web)**
+   for monitoring business summaries, sales charts, staff activity, and table QR settings.
+5. **Staff Workspace (Web)**
+   for receiving customer orders and updating their preparation status.
 
 ## Key Features
 
