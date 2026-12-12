@@ -12,12 +12,6 @@
   A café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
 </p>
 
-<p align="center">
-  <a href="https://github.com/akimmstar/velora-coffee-house/releases/latest"><strong>Download Latest Release</strong></a>
-  ·
-  <a href="https://github.com/akimmstar/velora-coffee-house">View Repository</a>
-</p>
-
 ---
 
 This repository serves as a **project showcase and application documentation**. The distributable application package is published on the **GitHub Releases** page.
