@@ -166,7 +166,17 @@ Replace the link below after setting up the repository:
 
 ---
 
+
+<h1 align="center">
+  <img src="velora-logo.png" alt="Velora Logo" width="110" align="middle" />
+  Velora
+</h1>
+
 <p align="center">
-  <strong>Velora Coffee House</strong><br>
+  <strong>COFFEE HOUSE MANAGEMENT SYSTEM</strong><br />
   <em>A little pause in your day.</em>
+</p>
+
+<p align="center">
+  A café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
 </p>
