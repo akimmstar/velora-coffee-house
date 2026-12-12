@@ -1,10 +1,26 @@
-# Velora — Coffee House Management System
+<h1 align="center">
+  <img src="velora-logo.png" alt="Velora coffee logo" width="100" align="middle" />
+  &nbsp; Velora
+</h1>
 
-**Velora** is a café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
+<p align="center">
+  <strong>COFFEE HOUSE MANAGEMENT SYSTEM</strong><br>
+  <em>A little pause in your day.</em>
+</p>
 
-> *A little pause in your day.*
+<p align="center">
+  A café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
+</p>
 
-This repository serves as a **project showcase and application documentation**. The distributable application package can be published on the **GitHub Releases** page.
+<p align="center">
+  <a href="https://github.com/akimmstar/velora-coffee-house/releases/latest"><strong>Download Latest Release</strong></a>
+  ·
+  <a href="https://github.com/akimmstar/velora-coffee-house">View Repository</a>
+</p>
+
+---
+
+This repository serves as a **project showcase and application documentation**. The distributable application package is published on the **GitHub Releases** page.
 
 ## Table of Contents
 
@@ -19,12 +35,9 @@ This repository serves as a **project showcase and application documentation**. 
 
 Velora has three main areas of use shown in this documentation:
 
-1. **Desktop Application**
-   for menu and inventory management, cashier transactions, payment history, order queues, and owner reports.
-3. **Owner Command Center (Web)**
-   for monitoring business summaries, sales charts, staff activity, and table QR settings.
-5. **Staff Workspace (Web)**
-   for receiving customer orders and updating their preparation status.
+1. **Desktop Application** — for menu and inventory management, cashier transactions, payment history, order queues, and owner reports.
+2. **Owner Command Center (Web)** — for monitoring business summaries, sales charts, staff activity, and table QR settings.
+3. **Staff Workspace (Web)** — for receiving customer orders and updating their preparation status.
 
 ## Key Features
 
@@ -158,25 +171,13 @@ The following screenshots are included in the `screenshots/` folder:
 
 ## Download the Application
 
-The application package can be distributed through the repository's **Releases** page. Upload the reviewed distribution package to the *Assets* section of the relevant release.
+The application package is distributed through the repository's **Releases** page. Download the latest reviewed Windows package from the link below.
 
-Replace the link below after setting up the repository:
-
-**[Download Velora — GitHub Releases](https://github.com/akimmstar/velora-coffee-house/releases/latest)**
+**[Download Velora — Latest Windows Release](https://github.com/akimmstar/velora-coffee-house/releases/latest)**
 
 ---
 
-
-<h1 align="center">
-  <img src="velora-logo.png" alt="Velora Logo" width="110" align="middle" />
-  Velora
-</h1>
-
 <p align="center">
-  <strong>COFFEE HOUSE MANAGEMENT SYSTEM</strong><br />
+  <strong>Velora Coffee House</strong><br>
   <em>A little pause in your day.</em>
-</p>
-
-<p align="center">
-  A café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
 </p>
