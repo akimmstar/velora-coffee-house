@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="velora-logo.png" alt="Velora coffee logo" width="100" align="middle" />
+  <img src="velora-logo.png" alt="Velora coffee logo" width="92" align="middle" />
   &nbsp; Velora
 </h1>
 
@@ -9,163 +9,128 @@
 </p>
 
 <p align="center">
-  A café operations management application that combines a desktop application and web dashboards to help manage menus, inventory, cashier transactions, customer orders, staff activities, and owner monitoring.
+  An integrated café management project with a desktop point-of-sale application and web dashboards for staff operations and owner monitoring.
+</p>
+
+<p align="center">
+  <a href="https://github.com/akimmstar/velora-coffee-house/releases/latest"><strong>Download Latest Release</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#screenshots"><strong>View Screenshots</strong></a>
 </p>
 
 ---
 
-This repository serves as a **project showcase and application documentation**. The distributable application package is published on the **GitHub Releases** page.
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [Application Workflow](#application-workflow)
-- [Screenshot Documentation](#screenshot-documentation)
-- [Usage Notes](#usage-notes)
-- [Download the Application](#download-the-application)
-
 ## Overview
 
-Velora has three main areas of use shown in this documentation:
+**Velora** brings daily café operations into one connected system. The desktop application supports cashier transactions, menu and stock management, order history, queues, and owner reports. Its web interface provides a staff workspace and an owner command center for monitoring operations and the menu catalogue.
 
-1. **Desktop Application** — for menu and inventory management, cashier transactions, payment history, order queues, and owner reports.
-2. **Owner Command Center (Web)** — for monitoring business summaries, sales charts, staff activity, and table QR settings.
-3. **Staff Workspace (Web)** — for receiving customer orders and updating their preparation status.
+This repository is the project showcase and documentation. The distributable Windows application is published separately through **GitHub Releases**.
 
-## Key Features
+## Main Modules
 
-| Area | Features |
+| Module | What it does |
 |---|---|
-| Desktop Authentication | Log in with a username and password, and configure the database connection. |
-| Menu & Inventory | Add, edit, delete, and search menu items, and view available stock. |
-| Cashier | Select menu items, adjust order quantities, review the cart, and save orders. |
-| Order History | View transactions, open order details, process payments, and reprint receipts. |
-| Desktop and Owner Order Queues | Monitor order progress, view active queues, and access order history. |
-| Owner Inventory Management | Add stock with a reason and keep a record of stock additions. |
-| Owner Reports | Select a date range, view sales summaries, monitor unpaid orders, and export data to CSV. |
-| Owner Command Center | View operational summaries, sales charts, staff status, and café settings. |
-| Table QR Codes | Generate ordering QR codes for customer tables and open the related ordering links. |
-| Staff Workspace | Monitor new orders and update their preparation status. |
+| Desktop login | Provides staff/owner access and database connection settings. |
+| Menu & stock | Adds, edits, searches, and manages menu items, prices, categories, and portion stock. |
+| Cashier | Builds customer orders, adjusts quantities, reviews the cart, and saves transactions. |
+| Order history | Reviews transactions, payment status, order details, and receipt-related records. |
+| Order queue | Tracks order progress and separates active orders from order history. |
+| Owner reports | Filters a reporting period, reviews revenue and unpaid orders, views sales trends, and exports CSV data. |
+| Owner stock | Monitors stock levels, records stock replenishment, and keeps a stock-addition journal. |
+| Staff workspace (Web) | Gives staff a web-based place to monitor incoming orders and operational updates. |
+| Owner Command Center (Web) | Summarizes business activity, sales performance, staff activity, and the menu catalogue. |
 
-## Application Workflow
+## Screenshots
 
-The following sequence is organized according to the functions and statuses visible in the Velora interface.
+The screenshots below show the latest interface supplied for this documentation. The five web screenshots have been cropped to remove the browser tabs, address bar, and browser toolbar.
 
-### 1. Open the Application and Log In
+### Desktop Application
 
-Launch the Velora desktop application and sign in using an account that has already been set up. If the database connection is not available, open **Database Connection Settings** before continuing.
+#### 1. Login
 
-![Velora desktop login screen](screenshots/01-login-desktop.png)
+![Velora desktop login](screenshots/01-login-desktop.png)
 
-### 2. Set Up the Menu and Initial Inventory
+#### 2. Menu and Stock
 
-On the **Menu & Inventory** page, authorized users can manage the menu catalog. The form includes an item code, menu name, category, price, and portion stock. Menu items can be searched and selected for editing.
+![Menu and stock management](screenshots/02-menu-and-stock-desktop.png)
 
-![Menu and inventory page](screenshots/02-menu-dan-stok.png)
+#### 3. Cashier
 
-To replenish inventory, open the **Owner Stock** page. Enter the additional quantity and the reason for the stock addition. The system displays each menu item's stock level along with the stock addition history. In the application interface, stock levels of **5 portions or fewer** are specially highlighted.
+![Cashier screen](screenshots/03-cashier-desktop.png)
 
-![Owner stock replenishment](screenshots/06-restok-owner.png)
+#### 4. Order History
 
-### 3. Set Up Table QR Codes and Payment Settings
+![Order history screen](screenshots/04-order-history-desktop.png)
 
-Open **Owner Command Center → Settings**. In the **Manage Table QR Codes** section, enter a table label and generate an ordering QR code. Each table QR code has a customer link that can be opened to access the ordering page.
+#### 5. Order Queue
 
-Table QR codes are used for ordering and are **separate from QRIS payment codes**.
+![Desktop order queue](screenshots/05-order-queue-desktop.png)
 
-![Table QR and QRIS settings](screenshots/10-pengaturan-qr-meja.png)
+#### 6. Owner Reports
 
-**QRIS note:** The application screenshot shows **DEMO MODE**. This mode does not process real transfers. For actual operations, use an official merchant QRIS code and a website served over HTTPS. Payments should still be verified by matching the transaction with the official merchant application.
+![Owner reports dashboard](screenshots/06-owner-report-desktop.png)
 
-### 4. Receive Customer Orders Through the Web
+The date selector can be used to set the reporting period.
 
-Once the table QR codes have been set up, customers can open the link from a QR code to access the ordering page. Orders submitted through the web can be monitored from the web orders area and the staff workspace.
+![Owner report date picker](screenshots/07-report-date-picker.png)
 
-### 5. Process Orders in the Staff Workspace
+#### 7. Owner Order Queue
 
-Staff members use the **Staff Workspace** to monitor new orders and orders currently being prepared. The workspace displays an order-count summary and automatically refreshes every 10 seconds.
+![Owner order queue and order progress](screenshots/08-owner-order-queue.png)
 
-![Staff dashboard](screenshots/11-workspace-staf.png)
+#### 8. Owner Stock Management
 
-On the order processing page, staff can open an order card and start preparing it by selecting **Start Preparing**.
+The owner stock page provides a stock overview and a form for recording additional portions.
 
-The order statuses shown in the application follow this sequence:
+![Owner stock overview](screenshots/09-owner-stock-overview.png)
 
-**Waiting → Preparing → Ready for Pickup → Completed**
+The stock journal records the time, menu item, quantity added, reason, and owner account.
 
-![Staff order processing](screenshots/12-proses-pesanan-staf.png)
+![Owner stock journal](screenshots/10-owner-stock-journal.png)
 
-### 6. Monitor the Order Queue in the Desktop Application
+### Web Application
 
-The **Order Queue** page in the desktop application displays the order number, customer or table, service type, preparation status, payment status, and notes. From this page, users can open order details or update the order status, as well as open the customer display.
+#### 9. Staff Login
 
-![Desktop order queue](screenshots/13-antrean-pesanan-desktop.png)
+![Velora staff web login](screenshots/11-staff-login-web.png)
 
-### 7. Handle In-Person Transactions at the Cashier
+#### 10. Staff Workspace
 
-For orders handled directly at the cashier, open the **Cashier** page in the desktop application. Select menu items, set their quantities, add them to the cart, and save the order. The cashier interface provides an estimated total and a **Save Order · Unpaid** option.
+![Staff operational workspace](screenshots/12-staff-workspace-web.png)
 
-![Desktop cashier page](screenshots/03-kasir.png)
+#### 11. Owner Command Center
 
-### 8. Monitor the Owner Queue and Order History
+![Owner Command Center](screenshots/13-owner-command-center-web.png)
 
-The **Owner Order Queue** page displays active orders along with their timestamps, customer or table, menu items, portion quantities, totals, payment statuses, and preparation statuses. Active orders and order history are available in separate tabs.
+#### 12. Sales Analytics and Staff Monitoring
 
-![Desktop owner order queue](screenshots/05-antrean-owner-desktop.png)
+![Sales analytics and staff monitoring](screenshots/14-sales-analytics-and-staff-monitor-web.png)
 
-The **Order History** page is used to review saved transactions. From this page, users can open order details, continue with payment processing, or reprint receipts.
+#### 13. Live Menu Catalogue
 
-![Order history](screenshots/04-riwayat-pesanan.png)
+![Web menu catalogue and stock](screenshots/15-menu-catalog-web.png)
 
-**Important:** The **Paid** payment status is different from the **Completed** order status. According to the application interface, an order must be fully paid before its preparation status can be marked as completed.
+## Typical Workflow
 
-### 9. Monitor Operations and Owner Reports
+1. Sign in to the desktop application with a registered staff or owner account.
+2. Set up the menu catalogue and initial portion stock.
+3. Create customer orders through the cashier or the supported web ordering flow.
+4. Monitor incoming orders from the order queue and staff workspace.
+5. Update order progress as preparation moves forward.
+6. Review transactions, stock changes, and sales performance from the owner pages.
 
-Owners can use the **Owner Command Center** to view an overview of business operations.
+## Notes
 
-![Owner Command Center](screenshots/08-owner-command-center.png)
+- Configure and activate the database connection before using features that require stored data.
+- Payment status and order-preparation status are separate pieces of information.
+- The online staff monitor reflects activity detected on the staff website; it does not detect activity inside the desktop application.
+- The screenshots are interface documentation and may contain demonstration transactions or sample operational data.
+- Do not publish passwords, database credentials, private configuration files, QR tokens, or real customer information.
+- Table ordering QR codes and QRIS payment codes have different purposes. Any QRIS demo mode is for demonstration only and does not process real transfers.
 
-The analytics section displays sales charts and staff activity status. In this view, a staff member's online status is based on activity on the staff website within the last 90 seconds; desktop application usage is not detected by this web monitor.
+## Download
 
-![Sales chart and staff status](screenshots/09-analitik-penjualan-dan-staf.png)
-
-In the desktop application, the **Owner Reports** page provides date filters, a display button, sales revenue summaries, unpaid-order information, a sales chart, and CSV export.
-
-![Desktop owner reports](screenshots/07-laporan-owner.png)
-
-## Screenshot Documentation
-
-The following screenshots are included in the `screenshots/` folder:
-
-| No. | File | Description |
-|---:|---|---|
-| 1 | `01-login-desktop.png` | Desktop application login |
-| 2 | `02-menu-dan-stok.png` | Menu catalog and inventory management |
-| 3 | `03-kasir.png` | Cashier transactions |
-| 4 | `04-riwayat-pesanan.png` | Transaction and payment history |
-| 5 | `05-antrean-owner-desktop.png` | Owner's active queue and order history |
-| 6 | `06-restok-owner.png` | Stock replenishment and stock records |
-| 7 | `07-laporan-owner.png` | Sales reports and CSV export |
-| 8 | `08-owner-command-center.png` | Web-based owner dashboard |
-| 9 | `09-analitik-penjualan-dan-staf.png` | Sales chart and staff monitoring |
-| 10 | `10-pengaturan-qr-meja.png` | Table QR settings and QRIS demo status |
-| 11 | `11-workspace-staf.png` | Staff dashboard |
-| 12 | `12-proses-pesanan-staf.png` | Order preparation workflow |
-| 13 | `13-antrean-pesanan-desktop.png` | Desktop application order queue |
-
-## Usage Notes
-
-- Make sure the database connection is configured before using features that require stored data.
-- Table QR codes and QRIS payment codes serve different purposes.
-- QRIS is in **Demo Mode** in this documentation; it does not represent real payment acceptance.
-- Do not publish passwords, database credentials, private configuration files, QR tokens, or customer data.
-- The QR code and local link in the table QR settings screenshot have been obscured so local network information and tokens are not exposed.
-- This documentation describes the features visible in the screenshots. Installation instructions, version details, and technical specifications can be added according to the released application build.
-
-## Download the Application
-
-The application package is distributed through the repository's **Releases** page. Download the latest reviewed Windows package from the link below.
+Download the latest reviewed Windows package from the repository's Releases page:
 
 **[Download Velora — Latest Windows Release](https://github.com/akimmstar/velora-coffee-house/releases/latest)**
 
